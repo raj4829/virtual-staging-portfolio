@@ -1,10 +1,10 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Virtual Staging That Sells Empty Listings Faster | Raj</title>
+<title>Empty Rooms Sit Longer and Take $10k+ Price Cuts | Virtual Staging by Raj</title>
 <meta name="description" content="24-hour turnaround. Photo-realistic 2K virtual staging plus 9:16 MLS/Instagram slider reels. Get 1 free staged room.">
 <meta name="theme-color" content="#1c1b1a">
-<meta property="og:title" content="Virtual Staging That Sells Empty Listings Faster"><meta property="og:description" content="Photo-realistic 2K staging + 9:16 slider reels in 24 hours."><meta property="og:image" content="img/living-room-after-1600.webp">
+<meta property="og:title" content="Empty Rooms Sit Longer and Take $10k+ Price Cuts"><meta property="og:description" content="Photo-realistic 2K staging + 9:16 slider reels in 24 hours."><meta property="og:image" content="img/living-room-after-1600.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -55,7 +55,34 @@ h2{font-family:var(--serif);font-weight:500;font-size:clamp(30px,5.5vw,48px);lin
 .list li{padding-left:30px;position:relative;color:#e7e1d4}
 .list li:before{content:"";position:absolute;left:0;top:.55em;width:14px;height:1px;background:var(--gold)}
 .list b{color:#fff;font-weight:600}
+/* trust strip */
+.trust{background:#efe9dd;border-bottom:1px solid #e0d8c8;padding:30px 0;text-align:center}
+.trust p.who{font-family:var(--serif);font-size:clamp(21px,3.4vw,28px);line-height:1.3;max-width:720px;margin:0 auto 12px}
+.trust p.line{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#6b655b;font-weight:500}
+.trust p.line span{color:var(--gold);padding:0 8px}
+/* guarantee */
+.cta-row{display:inline-flex;flex-direction:column;align-items:center;gap:20px;max-width:100%}
+.guarantee{text-align:center;max-width:420px;padding:14px 22px;border-left:1px solid var(--gold);border-right:1px solid var(--gold)}
+.guarantee b{display:block;font-family:var(--serif);font-weight:600;font-size:22px;line-height:1.2;color:var(--ink)}
+.guarantee span{display:block;font-size:13px;color:#6b655b;margin-top:6px;line-height:1.5}
+.hero .guarantee{border-color:rgba(184,155,100,.6)}.hero .guarantee b{color:var(--paper)}.hero .guarantee span{color:#b9b2a4}
 /* offer */
+.anchor{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 22px;max-width:820px;margin:30px auto 40px;padding:20px 24px;border:1px solid #ddd4c2;border-radius:4px;background:#fbf8f2}
+.anchor div{font-size:15px;color:#6b655b}.anchor b{color:var(--ink);font-weight:600}
+.anchor .old b{color:#7a7268;font-weight:500}
+.anchor .arrow{font-family:var(--serif);font-size:28px;color:var(--gold);line-height:1}
+.tiers{display:grid;gap:18px;margin:0 0 44px;text-align:left}
+.tier{position:relative;background:#fbf8f2;border:1px solid #ddd4c2;border-radius:4px;padding:30px 24px 26px;display:flex;flex-direction:column}
+.tier.pop{border-color:var(--ink);box-shadow:0 24px 50px -30px rgba(0,0,0,.5)}
+.tier .tag{position:absolute;top:-11px;left:24px;background:var(--ink);color:var(--paper);font-size:10px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;padding:4px 10px;border-radius:2px}
+.tier h3{font-family:var(--serif);font-weight:600;font-size:26px;line-height:1.15}
+.tier .cost{font-family:var(--serif);font-size:46px;line-height:1;margin:12px 0 16px}
+.tier ul{list-style:none;display:grid;gap:9px;font-size:14px;color:#5c564d}
+.tier li{padding-left:20px;position:relative}
+.tier li:before{content:"";position:absolute;left:0;top:.7em;width:10px;height:1px;background:var(--gold)}
+.tier .tbtn{margin-top:auto;display:inline-block;text-align:center;padding:12px 18px;border:1px solid var(--ink);border-radius:2px;color:var(--ink);text-decoration:none;font-size:14px;font-weight:600;letter-spacing:.03em}
+.tier ul{margin-bottom:22px}
+.tier.pop .tbtn{background:var(--ink);color:var(--paper)}
 .offer{max-width:720px;margin:0 auto;text-align:center}
 .price{display:flex;justify-content:center;gap:10px 40px;flex-wrap:wrap;margin:34px 0}
 .price div{border-top:1px solid #cfc7b6;padding-top:16px;min-width:200px}
@@ -63,18 +90,25 @@ h2{font-family:var(--serif);font-weight:500;font-size:clamp(30px,5.5vw,48px);lin
 .price span{font-size:13px;color:#6b655b}
 footer{background:var(--ink);color:var(--muted);text-align:center;padding:34px 20px;font-size:13px}
 footer a{color:var(--paper)}
-@media(min-width:900px){.reel{grid-template-columns:320px 1fr;gap:80px}.hero{padding:120px 0 90px}.phone{margin:0}.rooms{gap:80px}}
+@media(min-width:900px){.cta-row{flex-direction:row;gap:28px}.tiers{grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}.reel{grid-template-columns:320px 1fr;gap:80px}.hero{padding:120px 0 90px}.phone{margin:0}.rooms{gap:80px}}
 @media(max-width:600px){section{padding:60px 0}.knob{width:46px;height:46px;margin:-23px 0 0 -23px}.btn{width:100%;text-align:center}.price strong{font-size:38px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style></head>
 <body>
 <header class="hero"><div class="wrap">
   <div class="eyebrow">Virtual Staging · Austin, TX Portfolio</div>
-  <h1>Virtual Staging That Sells Empty Listings Faster</h1>
-  <p class="sub">24-hour turnaround · Photo-realistic 2K staging + 9:16 MLS/Instagram slider reels</p>
-  <a class="btn" href="mailto:rajsingh1072001@gmail.com?subject=Free%20Staged%20Room%20Request&body=Hi%20Raj%2C%0A%0AHere%20is%20my%20listing%20link%20for%20a%20free%20staged%20room%3A%20">Get 1 Free Staged Room</a>
-  <p class="note">No obligation. Send a listing link and see your room staged.</p>
+  <h1>Empty Rooms Sit Longer and Take $10k+ Price Cuts.</h1>
+  <p class="sub">Get photo-realistic 2K virtual staging + a 9:16 MLS/Instagram slider reel in 24 hours—before your next weekend showing.</p>
+  <div class="cta-row">
+    <a class="btn" href="mailto:rajsingh1072001@gmail.com?subject=Free%20Staged%20Room%20Request&body=Hi%20Raj%2C%0A%0AHere%20is%20my%20listing%20link%20for%20a%20free%20staged%20room%3A%20">Get 1 Free Staged Room</a>
+    <div class="guarantee"><b>1st Room Free — Pay $0 Unless You Love It.</b><span>Send your listing link and I'll stage your main empty room free today. Zero obligation.</span></div>
+  </div>
 </div></header>
+
+<aside class="trust" aria-label="Why agents choose this"><div class="wrap">
+  <p class="who">Look like the sharpest luxury listing agent in your market—show sellers a magazine-ready listing on Day 1.</p>
+  <p class="line">Built by Raj<span>·</span>24-Hour Turnaround<span>·</span>MLS-Safe (Zero AI Warping)</p>
+</div></aside>
 
 <section id="work"><div class="wrap">
   <div class="eyebrow">Real before &amp; after</div>
@@ -130,11 +164,22 @@ footer a{color:var(--paper)}
 </div></section>
 
 <section id="offer"><div class="wrap offer">
-  <div class="eyebrow">Simple offer</div>
+  <div class="eyebrow">Simple pricing</div>
   <h2>Try 1 room free on your current empty listing</h2>
-  <p class="lead" style="margin:0 auto">Zero obligation. If you like it, we do the rest of the listing.</p>
-  <div class="price"><div><strong>$0</strong><span>Your first staged room</span></div><div><strong>$99+</strong><span>Full listing packages, starting at</span></div></div>
-  <a class="btn dark" href="mailto:rajsingh1072001@gmail.com?subject=Free%20Staged%20Room%20Request&body=Hi%20Raj%2C%0A%0AHere%20is%20my%20listing%20link%20for%20a%20free%20staged%20room%3A%20">Get 1 Free Staged Room</a>
+  <div class="anchor">
+    <div class="old">Physical Staging: <b>$2,500+ &amp; 5 days</b></div>
+    <div class="arrow" aria-hidden="true">→</div>
+    <div>Our Virtual Staging + Reel: <b>$99 &amp; 24 hours</b></div>
+  </div>
+  <div class="tiers">
+    <div class="tier"><h3>Single Room</h3><div class="cost">$45</div><ul><li>1 photo-realistic 2K staged room</li><li>24h delivery</li></ul><a class="tbtn" href="mailto:rajsingh1072001@gmail.com?subject=Single%20Room%20Request&body=Hi%20Raj%2C%0A%0AHere%20is%20my%20listing%20link%3A%20">Request this package</a></div>
+    <div class="tier pop"><span class="tag">Most Popular</span><h3>3-Room Pack + Reel</h3><div class="cost">$99</div><ul><li>3 staged 2K rooms</li><li>9:16 Instagram/Reels slider video</li><li>Landscape showcase</li><li>24h delivery</li></ul><a class="tbtn" href="mailto:rajsingh1072001@gmail.com?subject=3-Room%20Pack%20%2B%20Reel%20Request&body=Hi%20Raj%2C%0A%0AHere%20is%20my%20listing%20link%3A%20">Start with my free room</a></div>
+    <div class="tier"><h3>Full Home (6 Rooms + Reel)</h3><div class="cost">$149</div><ul><li>6 staged 2K rooms</li><li>9:16 slider reel</li><li>Landscape showcase</li><li>Priority 24h delivery</li></ul><a class="tbtn" href="mailto:rajsingh1072001@gmail.com?subject=Full%20Home%20%286%20Rooms%20%2B%20Reel%29%20Request&body=Hi%20Raj%2C%0A%0AHere%20is%20my%20listing%20link%3A%20">Request this package</a></div>
+  </div>
+  <div class="cta-row">
+    <a class="btn dark" href="mailto:rajsingh1072001@gmail.com?subject=Free%20Staged%20Room%20Request&body=Hi%20Raj%2C%0A%0AHere%20is%20my%20listing%20link%20for%20a%20free%20staged%20room%3A%20">Get 1 Free Staged Room</a>
+    <div class="guarantee"><b>1st Room Free — Pay $0 Unless You Love It.</b><span>Send your listing link and I'll stage your main empty room free today. Zero obligation.</span></div>
+  </div>
 </div></section>
 
 <footer>Virtual staging by Raj · <a href="mailto:rajsingh1072001@gmail.com">rajsingh1072001@gmail.com</a><br>Staged images are digitally created and disclosed as virtually staged.</footer>
