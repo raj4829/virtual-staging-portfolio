@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Virtual Staging That Sells Empty Listings Faster | Raj</title>
+<meta name="description" content="24-hour turnaround. Photo-realistic 2K virtual staging plus 9:16 MLS/Instagram slider reels. Get 1 free staged room.">
+<meta name="theme-color" content="#1c1b1a">
+<meta property="og:title" content="Virtual Staging That Sells Empty Listings Faster"><meta property="og:description" content="Photo-realistic 2K staging + 9:16 slider reels in 24 hours."><meta property="og:image" content="img/living-room-after-1600.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1c1b1a;--ink2:#2a2826;--paper:#f6f2ea;--muted:#8a8378;--gold:#b89b64;--serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;--sans:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.btn{display:inline-block;background:var(--paper);color:var(--ink);padding:16px 30px;border-radius:2px;font-weight:600;font-size:15px;letter-spacing:.04em;text-decoration:none;transition:transform .2s,background .2s}
+.btn:hover{background:#fff;transform:translateY(-1px)}
+.btn.dark{background:var(--ink);color:var(--paper)}.btn.dark:hover{background:#000}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:500}
+/* hero */
+.hero{background:var(--ink);color:var(--paper);padding:84px 0 72px;text-align:center}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(38px,8vw,76px);line-height:1.05;margin:18px auto 20px;max-width:860px;letter-spacing:-.01em}
+.hero p.sub{color:#cfc8ba;font-size:clamp(15px,2.6vw,18px);max-width:640px;margin:0 auto 34px}
+.hero .note{margin-top:16px;font-size:13px;color:var(--muted)}
+.hero-img{margin-top:56px}
+/* sections */
+section{padding:84px 0}
+h2{font-family:var(--serif);font-weight:500;font-size:clamp(30px,5.5vw,48px);line-height:1.1;margin:10px 0 14px}
+.lead{color:#5c564d;max-width:560px}
+.rooms{display:grid;gap:56px;margin-top:44px}
+.room-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin-bottom:14px}
+.room-head .num{font-family:var(--serif);color:var(--gold);font-size:22px}
+.room-head h3{font-family:var(--serif);font-weight:600;font-size:28px}
+.room-head p{flex-basis:100%;color:#6b655b;font-size:14px}
+/* slider */
+.ba{position:relative;aspect-ratio:3/2;overflow:hidden;border-radius:4px;background:#ddd;cursor:ew-resize;touch-action:pan-y;user-select:none;-webkit-user-select:none;--p:50%;box-shadow:0 20px 50px -25px rgba(0,0,0,.45);outline-offset:4px}
+.ba:focus-visible{outline:2px solid var(--gold)}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-user-drag:none}
+.before-wrap{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--p)) 0 0);will-change:clip-path}
+.handle{position:absolute;top:0;bottom:0;left:var(--p);width:0;will-change:left}
+.handle .line{position:absolute;top:0;bottom:0;left:-1px;width:2px;background:rgba(255,255,255,.95);box-shadow:0 0 12px rgba(0,0,0,.35)}
+.knob{position:absolute;top:50%;left:0;width:52px;height:52px;margin:-26px 0 0 -26px;border-radius:50%;background:rgba(255,255,255,.96);color:var(--ink);display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.ba.dragging .knob{transform:scale(.94)}
+.pill{position:absolute;top:14px;padding:6px 12px;border-radius:99px;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;background:rgba(28,27,26,.72);color:#fff;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);pointer-events:none}
+.pill-l{left:14px}.pill-r{right:14px;background:rgba(184,155,100,.92);color:#1c1b1a}
+.hint{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);background:rgba(255,255,255,.92);color:var(--ink);font-size:12px;font-weight:600;letter-spacing:.06em;padding:7px 14px;border-radius:99px;pointer-events:none;transition:opacity .5s;white-space:nowrap}
+.ba.touched .hint{opacity:0}
+/* reel */
+.dark-sec{background:var(--ink);color:var(--paper)}
+.dark-sec .lead{color:#b9b2a4}
+.reel{display:grid;gap:40px;align-items:center;margin-top:40px}
+.phone{width:min(100%,300px);margin:0 auto;aspect-ratio:9/16;border-radius:26px;overflow:hidden;background:#000;box-shadow:0 30px 60px -20px rgba(0,0,0,.7);border:1px solid #3a3733}
+.phone video{width:100%;height:100%;object-fit:cover;display:block}
+.list{list-style:none;display:grid;gap:18px}
+.list li{padding-left:30px;position:relative;color:#e7e1d4}
+.list li:before{content:"";position:absolute;left:0;top:.55em;width:14px;height:1px;background:var(--gold)}
+.list b{color:#fff;font-weight:600}
+/* offer */
+.offer{max-width:720px;margin:0 auto;text-align:center}
+.price{display:flex;justify-content:center;gap:10px 40px;flex-wrap:wrap;margin:34px 0}
+.price div{border-top:1px solid #cfc7b6;padding-top:16px;min-width:200px}
+.price strong{font-family:var(--serif);font-size:44px;font-weight:500;display:block;line-height:1}
+.price span{font-size:13px;color:#6b655b}
+footer{background:var(--ink);color:var(--muted);text-align:center;padding:34px 20px;font-size:13px}
+footer a{color:var(--paper)}
+@media(min-width:900px){.reel{grid-template-columns:320px 1fr;gap:80px}.hero{padding:120px 0 90px}.phone{margin:0}.rooms{gap:80px}}
+@media(max-width:600px){section{padding:60px 0}.knob{width:46px;height:46px;margin:-23px 0 0 -23px}.btn{width:100%;text-align:center}.price strong{font-size:38px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head>
+<body>
+<header class="hero"><div class="wrap">
+  <div class="eyebrow">Virtual Staging · Austin, TX Portfolio</div>
+  <h1>Virtual Staging That Sells Empty Listings Faster</h1>
+  <p class="sub">24-hour turnaround · Photo-realistic 2K staging + 9:16 MLS/Instagram slider reels</p>
+  <a class="btn" href="mailto:rajsingh1072001@gmail.com?subject=Free%20Staged%20Room%20Request&body=Hi%20Raj%2C%0A%0AHere%20is%20my%20listing%20link%20for%20a%20free%20staged%20room%3A%20">Get 1 Free Staged Room</a>
+  <p class="note">No obligation. Send a listing link and see your room staged.</p>
+</div></header>
+
+<section id="work"><div class="wrap">
+  <div class="eyebrow">Real before &amp; after</div>
+  <h2>Drag to see the difference</h2>
+  <p class="lead">One Austin home, three empty rooms. Same photo, same light — only the furniture is new.</p>
+  <div class="rooms">
+<article class="room">
+  <div class="room-head"><span class="num">01</span><h3>Living Room</h3><p>Fireplace living area, staged in warm neutrals.</p></div>
+  <div class="ba" data-ba tabindex="0" role="slider" aria-label="Before and after slider: Living Room" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+    <img class="img-after" src="img/living-room-after-1600.webp" srcset="img/living-room-after-800.webp 800w, img/living-room-after-1600.webp 1600w" sizes="(max-width:900px) 100vw, 1100px" width="1600" height="1067" alt="Living Room virtually staged"  draggable="false">
+    <div class="before-wrap"><img class="img-before" src="img/living-room-before-1600.webp" srcset="img/living-room-before-800.webp 800w, img/living-room-before-1600.webp 1600w" sizes="(max-width:900px) 100vw, 1100px" width="1600" height="1067" alt="Living Room empty"  draggable="false"></div>
+    <span class="pill pill-l">Empty</span><span class="pill pill-r">Staged</span>
+    <div class="handle"><span class="line"></span><span class="knob"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></div>
+    <span class="hint">Drag to compare</span>
+  </div>
+</article>
+<article class="room">
+  <div class="room-head"><span class="num">02</span><h3>Primary Bedroom</h3><p>A bare carpeted room turned into a calm retreat.</p></div>
+  <div class="ba" data-ba tabindex="0" role="slider" aria-label="Before and after slider: Primary Bedroom" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+    <img class="img-after" src="img/primary-bedroom-after-1600.webp" srcset="img/primary-bedroom-after-800.webp 800w, img/primary-bedroom-after-1600.webp 1600w" sizes="(max-width:900px) 100vw, 1100px" width="1600" height="1067" alt="Primary Bedroom virtually staged" loading="lazy" draggable="false">
+    <div class="before-wrap"><img class="img-before" src="img/primary-bedroom-before-1600.webp" srcset="img/primary-bedroom-before-800.webp 800w, img/primary-bedroom-before-1600.webp 1600w" sizes="(max-width:900px) 100vw, 1100px" width="1600" height="1067" alt="Primary Bedroom empty" loading="lazy" draggable="false"></div>
+    <span class="pill pill-l">Empty</span><span class="pill pill-r">Staged</span>
+    <div class="handle"><span class="line"></span><span class="knob"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></div>
+    <span class="hint">Drag to compare</span>
+  </div>
+</article>
+<article class="room">
+  <div class="room-head"><span class="num">03</span><h3>Home Office</h3><p>Spare space shown as a real work-from-home option.</p></div>
+  <div class="ba" data-ba tabindex="0" role="slider" aria-label="Before and after slider: Home Office" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+    <img class="img-after" src="img/home-office-after-1600.webp" srcset="img/home-office-after-800.webp 800w, img/home-office-after-1600.webp 1600w" sizes="(max-width:900px) 100vw, 1100px" width="1600" height="1067" alt="Home Office virtually staged" loading="lazy" draggable="false">
+    <div class="before-wrap"><img class="img-before" src="img/home-office-before-1600.webp" srcset="img/home-office-before-800.webp 800w, img/home-office-before-1600.webp 1600w" sizes="(max-width:900px) 100vw, 1100px" width="1600" height="1067" alt="Home Office empty" loading="lazy" draggable="false"></div>
+    <span class="pill pill-l">Empty</span><span class="pill pill-r">Staged</span>
+    <div class="handle"><span class="line"></span><span class="knob"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></div>
+    <span class="hint">Drag to compare</span>
+  </div>
+</article>
+  </div>
+</div></section>
+
+<section id="reel" class="dark-sec"><div class="wrap">
+  <div class="eyebrow">Made for Instagram, Reels &amp; MLS</div>
+  <h2>A scroll-stopping reel for every listing</h2>
+  <p class="lead">Buyers watch the room fill in. Agents post it the same day.</p>
+  <div class="reel">
+    <div class="phone"><video controls muted playsinline preload="none" poster="img/reel-poster.jpg"><source src="video/reel-9x16.mp4" type="video/mp4"></video></div>
+    <ul class="list">
+      <li><b>3 staged 2K rooms</b> — photo-realistic furniture that matches your photo's light and angle.</li>
+      <li><b>9:16 Instagram/Reels slider video</b> — ready to post, no editing on your side.</li>
+      <li><b>Landscape showcase video</b> — for your listing page and email.</li>
+      <li><b>Delivered in 24 hours.</b></li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="offer"><div class="wrap offer">
+  <div class="eyebrow">Simple offer</div>
+  <h2>Try 1 room free on your current empty listing</h2>
+  <p class="lead" style="margin:0 auto">Zero obligation. If you like it, we do the rest of the listing.</p>
+  <div class="price"><div><strong>$0</strong><span>Your first staged room</span></div><div><strong>$99+</strong><span>Full listing packages, starting at</span></div></div>
+  <a class="btn dark" href="mailto:rajsingh1072001@gmail.com?subject=Free%20Staged%20Room%20Request&body=Hi%20Raj%2C%0A%0AHere%20is%20my%20listing%20link%20for%20a%20free%20staged%20room%3A%20">Get 1 Free Staged Room</a>
+</div></section>
+
+<footer>Virtual staging by Raj · <a href="mailto:rajsingh1072001@gmail.com">rajsingh1072001@gmail.com</a><br>Staged images are digitally created and disclosed as virtually staged.</footer>
+
+<script>
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  document.querySelectorAll('[data-ba]').forEach(function(el){
+    var pos=50,raf=0,drag=false,id=null;
+    function set(p){pos=Math.max(0,Math.min(100,p));el.style.setProperty('--p',pos+'%');el.setAttribute('aria-valuenow',Math.round(pos))}
+    function fromX(x){var r=el.getBoundingClientRect();return (x-r.left)/r.width*100}
+    function touched(){el.classList.add('touched');cancelAnimationFrame(raf)}
+    el.addEventListener('pointerdown',function(e){
+      if(e.pointerType==='mouse'&&e.button!==0)return;
+      drag=true;id=e.pointerId;touched();el.classList.add('dragging');
+      try{el.setPointerCapture(id)}catch(_){}
+      el.__sx=e.clientX;el.__sy=e.clientY;el.__lock=e.pointerType!=='touch'?'x':null;
+      if(e.pointerType!=='touch')set(fromX(e.clientX));
+    });
+    el.addEventListener('pointermove',function(e){
+      if(!drag)return;
+      if(!el.__lock){var dx=Math.abs(e.clientX-el.__sx),dy=Math.abs(e.clientY-el.__sy);if(dx<6&&dy<6)return;el.__lock=dx>=dy?'x':'y'}
+      if(el.__lock==='x'){e.preventDefault();set(fromX(e.clientX))}
+    });
+    function end(){drag=false;el.classList.remove('dragging')}
+    el.addEventListener('pointerup',end);el.addEventListener('pointercancel',end);
+    el.addEventListener('lostpointercapture',end);
+    // touch: lock horizontal scrubbing, allow vertical page scroll
+    el.addEventListener('touchmove',function(e){if(drag&&el.__lock==='x')e.preventDefault()},{passive:false});
+    el.addEventListener('keydown',function(e){
+      var s=e.shiftKey?10:3,k=e.key;
+      if(k==='ArrowLeft'||k==='ArrowDown'){set(pos-s)}else if(k==='ArrowRight'||k==='ArrowUp'){set(pos+s)}
+      else if(k==='Home'){set(0)}else if(k==='End'){set(100)}else return;
+      e.preventDefault();touched();
+    });
+    // subtle initial hint when scrolled into view
+    if(!reduce&&'IntersectionObserver' in window){
+      var io=new IntersectionObserver(function(es){es.forEach(function(en){
+        if(!en.isIntersecting)return;io.disconnect();
+        if(el.classList.contains('touched'))return;
+        var t0=null,dur=1800;
+        function step(t){
+          if(el.classList.contains('touched'))return;
+          if(t0===null)t0=t;var k=(t-t0)/dur;
+          if(k>=1){set(50);return}
+          set(50+14*Math.sin(k*Math.PI*2)*(1-k*.3));raf=requestAnimationFrame(step)
+        }
+        setTimeout(function(){raf=requestAnimationFrame(step)},500);
+      })},{threshold:.6});
+      io.observe(el);
+    }
+  });
+})();
+</script>
+</body></html>
